@@ -1,0 +1,12 @@
+.chatScreen {
+    height: 100vh;
+    background-color: #232323;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.chatContainer {
+    height: 100%;
+    box-shadow: 0px 0px 20px #9f90ff50;
+    border-radius: 20px;
+}
