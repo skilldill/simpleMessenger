@@ -1,0 +1,7 @@
+.formSendMessage {
+    display: grid;
+    grid-template-columns: 1fr 130px 40px;
+    gap: 8px;
+    height: 60px;
+    align-items: center;
+}

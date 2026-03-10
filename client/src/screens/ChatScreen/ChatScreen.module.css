@@ -9,4 +9,40 @@
     height: 100%;
     box-shadow: 0px 0px 20px #9f90ff50;
     border-radius: 20px;
+
+    display: grid;
+    grid-template-columns: minmax(200px, 400px) minmax(400px, 1fr);
+}
+
+.chatContainerLeft {
+    padding: 10px;
+    display: grid;
+    grid-template-rows: 60px 1fr;
+}
+
+.chatContainerRight {
+    padding: 10px;
+    display: grid;
+    gap: 16px;
+    grid-template-rows: 1fr 120px;
+}
+
+@media screen and (max-width: 700px) {
+    .chatContainer {
+        display: block;
+        position: relative;
+    }
+
+    .chatContainerLeft {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 600px;
+        transform: translateX(-700px);
+    }
+
+    .chatContainerRight {
+        height: 100%;
+    }
 }
